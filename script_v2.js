@@ -11,7 +11,7 @@ import {
 // 🔥 Firebase init
 const app = initializeApp({
   apiKey: "AIzaSyADfPsLgzF9JKrQUSEB4pIN4xmeSjos404",
-  databaseURL: "https://pegasus-90f8c-default-rtdb.europe-west1.firebasedatabase.app",
+  databaseURL: "https://chat-2a745-default-rtdb.europe-west1.firebasedatabase.app/",
 });
 
 const db = getDatabase(app);
@@ -93,5 +93,6 @@ onValue(msgRef, (snapshot) => {
     }, 10000 - age);
   });
 });
+
 
 
